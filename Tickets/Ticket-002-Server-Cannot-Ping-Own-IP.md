@@ -76,3 +76,4 @@ Remove-NetIPAddress -InterfaceAlias "Ethernet 2" -IPAddress 198.168.10.10
 - Systematic elimination of causes
 - Static IP configuration
 - Windows Firewall and network profiles
+- 
