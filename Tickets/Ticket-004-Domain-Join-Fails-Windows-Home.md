@@ -4,7 +4,7 @@
 - **Category:** Active Directory
 - **Priority:** High
 - **Device:** Windows 11 VM (`Windows11Client`)
-- **Status:** In progress (client being rebuilt as Windows 11 Pro)
+- **Status:** Resolved
 - **Environment:** Personal lab, domain `lab.local`, client `192.168.10.20`
 
 ## 2. Reported Issue
@@ -39,7 +39,9 @@ Windows 11 Home cannot join an Active Directory domain. Only Pro, Enterprise and
 Created a new VM from the multi-edition Windows 11 ISO, with unattended installation turned off, and selected **Windows 11 Pro** during setup. The first VM's installer had chosen the edition automatically.
 
 ## 7. Verification
-_Pending: to be completed after the Pro client successfully joins `lab.local`._
+The new Pro client (`Windows11pro`) joined `lab.local`, and a domain account signed in successfully. The new VM first needed its lab IP configured (see Ticket #005).
+
+![Screenshot](../screenshots/ticket-004-domain-join.png)
 
 ## 8. Lessons Learned
 - Check edition and system requirements before troubleshooting the network.
